@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Vijay Bhatt
 
-<!--
-**vijayybhatt/vijayybhatt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A calm, focused mind exploring ideas, building tools, and quietly sharpening my craft.  
+I enjoy creating simple solutions for complex problems — especially with Python and automation.
 
-Here are some ideas to get you started:
+### 🌿 What I'm About
+- Calm energy, creative instincts  
+- Ambitious but grounded  
+- Always learning, always improving  
+- Building with intention, not noise  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Current Focus
+Improving my coding foundations and strengthening core programming skills — one clean line at a time.
+
+### ⚙️ Skills & Interests
+- **Python**  
+- **AI Automation**  
+- Minimal, meaningful software creation  
+- Transforming ideas into working systems  
+
+### 🌱 Growth Mindset
+I treat learning like a long-term project — slow, steady, and intentional.
+
+
